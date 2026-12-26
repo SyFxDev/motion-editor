@@ -1,0 +1,41 @@
+MOTION EDITOR — TEST BUILD LICENSE AGREEMENT
+============================================
+
+This software ("the Software") is provided to you for the sole purpose of
+private testing and evaluation. By downloading, installing, or running the
+Software, you agree to the terms below. If you do not agree, do not use the
+Software.
+
+1. OWNERSHIP
+   The Software, including all code, designs and assets, is owned by its
+   author. All rights are reserved. No ownership or intellectual-property
+   rights are transferred to you.
+
+2. LICENSE GRANTED
+   You are granted a personal, non-exclusive, non-transferable, revocable
+   license to install and run the Software on computers you own or control,
+   only to test and evaluate it. This license may be withdrawn at any time.
+
+3. RESTRICTIONS
+   You may NOT:
+   (a) copy, share, publish, sell, rent, sublicense or otherwise distribute
+       the Software or give it to anyone else;
+   (b) reverse-engineer, decompile, disassemble, or attempt to derive the
+       source code or recreate the Software, except where this restriction is
+       prohibited by applicable law;
+   (c) remove or alter any notices in the Software;
+   (d) use the Software for any commercial purpose.
+
+4. NO WARRANTY
+   The Software is a pre-release test build and is provided "AS IS", without
+   warranty of any kind, express or implied, including fitness for a particular
+   purpose. It may be unstable, may contain bugs, and may lose or corrupt data.
+   Keep backups of anything important.
+
+5. LIMITATION OF LIABILITY
+   To the maximum extent permitted by law, the author is not liable for any
+   damages arising from the use of, or inability to use, the Software.
+
+6. TERMINATION
+   This license ends automatically if you breach any term. On termination you
+   must stop using and delete all copies of the Software.
