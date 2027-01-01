@@ -1,40 +1,56 @@
-# Motion Editor for Windows
+<p align="center">
+  <img src="media/MotionFX.png" width="100%" alt="MotionFX by SyFx. Video editing and motion graphics for Windows.">
+</p>
 
-Cut a sequence, animate the camera and make titles move to the beat. Motion Editor is a free Windows video editor by [SyFx](https://syfx.dev/). Start editing without an account or license key.
+<p align="center"><strong>Cut to the beat. Animate a title. Build a camera move.</strong><br>
+A free video editor for Windows. Your projects stay on your PC. No account or key required.</p>
 
-**[Download Windows setup](https://github.com/SyFxDev/motion-editor/releases/latest/download/Motion-Editor-Setup-win64.exe)** · [Portable ZIP](https://github.com/SyFxDev/motion-editor/releases/latest/download/Motion-Editor-Portable.zip) · [Checksums](https://github.com/SyFxDev/motion-editor/releases/latest/download/SHA256SUMS.txt)
+<p align="center">
+  <a href="https://github.com/SyFxDev/MotionFX/releases/latest/download/MotionFX-Setup-win64.exe"><img src="media/download.png" width="304" alt="Download MotionFX for Windows x64"></a>
+</p>
 
-[![Animated type over a cut in the Motion Editor timeline](https://syfx.dev/studio-v2/motion-editor-title.png)](https://syfx.dev/motion-editor/#demo)
+<p align="center">
+  <a href="https://github.com/SyFxDev/MotionFX/releases/latest/download/MotionFX-Portable.zip"><b>Portable ZIP</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/SyFxDev/MotionFX/releases/latest">Release notes</a> &nbsp; · &nbsp;
+  <a href="https://github.com/SyFxDev/MotionFX/releases/latest/download/SHA256SUMS.txt">SHA-256 checksums</a>
+</p>
 
-[Watch the 13-second preview](https://syfx.dev/motion-editor/#demo) · [Watch vertically](https://syfx.dev/studio-v2/motion-editor-vertical.mp4) · [Release notes](https://github.com/SyFxDev/motion-editor/releases/latest)
+[![MotionFX with an animated title, the 3D camera panel and a layered timeline](media/title.png)](https://github.com/SyFxDev/MotionFX/releases/download/v0.2.2/MotionFX-wide.mp4)
 
-## What you can make
+<p align="center"><strong>MotionFX in 13 seconds</strong> &nbsp; · &nbsp;
+<a href="https://github.com/SyFxDev/MotionFX/releases/download/v0.2.2/MotionFX-wide.mp4">Widescreen MP4</a> &nbsp; · &nbsp;
+<a href="https://github.com/SyFxDev/MotionFX/releases/download/v0.2.2/MotionFX-vertical.mp4">Vertical MP4</a></p>
 
-- **Camera moves** — Set two poses, adjust the lens, pan or dolly, then preview the move on the clip.
-- **Animated type** — Style a title, animate its letters and time it to your footage.
-- **Custom effects** — Combine effects in FX Lab and expose the controls you want to reuse.
-- **Beat edits** — Work with keyframes, motion expressions, shake, creative presets and transitions.
-- **Finished cuts** — Compare against a reference, reframe for vertical video and queue exports.
+## Make an edit
 
-[Camera controls](https://syfx.dev/studio-v2/motion-editor-camera.png) · [Transitions](https://syfx.dev/studio-v2/motion-editor-cuts.png)
+| [![Set a start and end pose in MotionFX](media/camera.png)](media/camera.png) | [![Preview a transition at a cut](media/cuts.png)](media/cuts.png) |
+|:---|:---|
+| **Move the camera** | **Time the cut** |
+| Set two poses. Change the lens, dolly, yaw or roll, then preview the move before applying it. | Pick a transition and adjust its length and strength. Line up a hit with the playhead or a beat. |
 
-## Install
+- **Type and motion** — Animate letters, place keyframes or use an expression to repeat a move.
+- **FX Lab** — Combine effects, name the controls you want to adjust and save the design for your next project.
+- **Finishing** — Compare your edit with a reference, reframe it for vertical video and queue your exports.
 
-Use Windows 10 version 1903 or newer, or Windows 11, on an x64 PC. Setup installs for your Windows account. Internet access is needed for missing components such as FFmpeg, FFprobe and the Microsoft Visual C++ runtime. Some optional tools download models on first use. The Windows build is unsigned.
+## Your first minute
 
-For the portable version, extract the **whole ZIP** and open **motion-editor.exe**. Keep the included folders with the executable. If video tools are missing, follow the download prompt when importing a video.
+1. Start a project and drag an imported clip onto the timeline.
+2. Select the clip. Open **View → Creative studio**, choose **Camera → Snap push** and click **Preview**.
+3. Try **Start** or **End** to place the move, adjust its strength and apply it.
+4. Add text, save the project and choose **Export MP4**. Keep the original footage with your project.
 
-## Your first edit
+Press **F1** for shortcuts or **Ctrl+Shift+P** to search for a command or style.
 
-1. Create a project, import a clip and drag it onto the timeline.
-2. Select the clip, open **Presets** and preview a camera move in **Creative studio**.
-3. Add a title. In **Design**, try motion controls or open **FX lab** to build an effect.
-4. Save the project, keep the original media and choose **Export MP4**.
+## Install and update
 
-## Updates
+**Windows 10 version 1903 or later, or Windows 11, x64.** The installer sets up missing video tools and the Microsoft Visual C++ runtime. Those downloads and some optional models require internet access. The build is unsigned.
 
-Installed copies check GitHub on startup, verify the download and install it when the editor closes. Use **Settings → Version → Check for Updates** to check manually or turn off automatic checks. For portable copies, extract the new ZIP into a fresh folder. If you used a private test build, run the public installer once.
+- **Setup** installs for your Windows account. MotionFX checks GitHub at startup and installs verified updates on exit. Under **File → Settings → Version**, choose **Check for Updates** or turn automatic checks off.
+- **Portable** users can extract the entire ZIP, keep its folders together and run **MotionFX.exe**. To update, extract the next version into a fresh folder.
+- **Coming from Motion Editor?** Close the previous app and run MotionFX setup once. Your existing `.mgproj` projects, preferences and recovery files still work.
 
-[Report a problem](https://github.com/SyFxDev/motion-editor/issues) with the app version, Windows version and steps to reproduce it. Please keep private footage and account details out of public reports.
+[Report a bug](https://github.com/SyFxDev/MotionFX/issues/new) with your Windows version, app version and the steps that led to it. Please keep private footage and account details out of reports.
 
-This repository distributes compiled builds and public documentation. GitHub’s automatic source archives contain the documentation only. Use the installer or portable ZIP above.
+---
+
+Made by [SyFx](https://syfx.dev/). This repository contains public documentation and media. GitHub’s automatic source archives contain those same files. Use the Windows installer or portable ZIP to get the app.

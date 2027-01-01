@@ -1,11 +1,11 @@
-Motion Editor for Windows
+MotionFX for Windows
 Copyright 2027 SyFx. All rights reserved.
 
-You may install and use this free public build of Motion Editor on computers
+You may install and use this free public build of MotionFX on computers
 you own or control. You keep the rights to your own projects and exports.
 
-SyFx retains ownership of Motion Editor and its branding. To share the app,
-please link to https://syfx.dev/motion-editor/. This permission does not include
+SyFx retains ownership of MotionFX and its branding. To share the app,
+please link to https://syfx.dev/motionfx/. This permission does not include
 reselling the app, redistributing modified copies or using the SyFx brand as
 your own.
 
