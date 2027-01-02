@@ -15,11 +15,31 @@ A free video editor for Windows. Your projects stay on your PC. No account or ke
   <a href="https://github.com/SyFxDev/MotionFX/releases/latest/download/SHA256SUMS.txt">SHA-256 checksums</a>
 </p>
 
-[![MotionFX with an animated title, the 3D camera panel and a layered timeline](media/title.png)](https://github.com/SyFxDev/MotionFX/releases/download/v0.2.2/MotionFX-wide.mp4)
+## Watch MotionFX with Syra
 
-<p align="center"><strong>MotionFX in 13 seconds</strong> &nbsp; · &nbsp;
-<a href="https://github.com/SyFxDev/MotionFX/releases/download/v0.2.2/MotionFX-wide.mp4">Widescreen MP4</a> &nbsp; · &nbsp;
-<a href="https://github.com/SyFxDev/MotionFX/releases/download/v0.2.2/MotionFX-vertical.mp4">Vertical MP4</a></p>
+### Meet MotionFX · 0:34
+
+[![Meet MotionFX · After Hours](media/meet-motionfx.jpg)](https://syfx.dev/motionfx/?intro=meet-motionfx#demo)
+
+Drop Bloom glow onto a night shot, time a zoom to a custom sound effect and export in 4K at 60 fps.
+
+**[Play on syfx.dev](https://syfx.dev/motionfx/?intro=meet-motionfx#demo)** &nbsp; · &nbsp; [Widescreen MP4](https://github.com/SyFxDev/MotionFX/releases/download/v0.2.2/MotionFX-wide.mp4) &nbsp; · &nbsp; [Vertical MP4](https://github.com/SyFxDev/MotionFX/releases/download/v0.2.2/MotionFX-vertical.mp4) &nbsp; · &nbsp; [Captions](media/meet-motionfx.srt)
+
+### Coastline · 3D titles · 0:22
+
+[![Coastline · 3D titles](media/coastline.jpg)](https://syfx.dev/motionfx/?intro=coastline#demo)
+
+Give a title a dark edge with the 3D anime look, then flip the letters into place over a coastal railway.
+
+**[Play on syfx.dev](https://syfx.dev/motionfx/?intro=coastline#demo)** &nbsp; · &nbsp; [Widescreen MP4](https://github.com/SyFxDev/MotionFX/releases/download/v0.2.2/MotionFX-Coastline-wide.mp4) &nbsp; · &nbsp; [Vertical MP4](https://github.com/SyFxDev/MotionFX/releases/download/v0.2.2/MotionFX-Coastline-vertical.mp4) &nbsp; · &nbsp; [Captions](media/coastline.srt)
+
+### Skyline · Manga transitions · 0:21
+
+[![Skyline · Manga transitions](media/skyline.jpg)](https://syfx.dev/motionfx/?intro=skyline#demo)
+
+Turn two rooftop shots into an 18-frame Manga panel break in Creative studio.
+
+**[Play on syfx.dev](https://syfx.dev/motionfx/?intro=skyline#demo)** &nbsp; · &nbsp; [Widescreen MP4](https://github.com/SyFxDev/MotionFX/releases/download/v0.2.2/MotionFX-Skyline-wide.mp4) &nbsp; · &nbsp; [Vertical MP4](https://github.com/SyFxDev/MotionFX/releases/download/v0.2.2/MotionFX-Skyline-vertical.mp4) &nbsp; · &nbsp; [Captions](media/skyline.srt)
 
 ## Make an edit
 
